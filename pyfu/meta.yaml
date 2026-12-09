@@ -30,7 +30,7 @@ requirements:
     - python
     - pip
     - setuptools
-    - astroconda-iraf-helpers
+    - astroconda-iraf-helpers  # [not arm64]
     run:
     - python >=3.6
     - numpy >=1.9
